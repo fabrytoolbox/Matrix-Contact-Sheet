@@ -56,11 +56,9 @@ ffprobe: legge durata, larghezza e altezza del video per calcolare l'intervallo 
 ffmpeg: usa i filtri fps (per estrarre i frame), scale (per ridimensionarli), drawtext (per i timestamp) e tile (per comporre la griglia). Il parametro nb_frames assicura che la griglia venga riempita completamente.
 
 📋 Roadmap
-v1.0 (attuale): Griglia fissa 4x3, timestamp, CLI + GUI Matrix, batch mode.
+v1.0 (attuale): Possibilità di scegliere griglie diverse (es. 5x4 o 3x3) direttamente dalla GUI., timestamp, CLI + GUI Matrix, batch mode.
 
-v1.1: Possibilità di scegliere griglie diverse (es. 5x4 o 3x3) direttamente dalla GUI.
-
-v1.2: Opzione per personalizzare il font e il colore dei timestamp.
+v1.1: Opzione per personalizzare il font e il colore dei timestamp.
 
 🔗 Tool correlati
 Fabry Toolbox — La raccolta completa delle utility.
